@@ -79,9 +79,3 @@ pig OR pigs OR camel*)) OR farmer* OR
 "farm worker*" OR herder* OR pastoralist* OR agropastoral* OR
 abattoir* OR slaughterhouse*))
 ```
-
----
-
-## Contact
-
-Corresponding author details are provided in the study protocol (Section 7).
