@@ -1,5 +1,16 @@
 # Full Search Strings
 
+This file contains the full, database-specific search strategies used for the systematic review
+**Livestock Exposure and Density as a One Health Determinant of Tuberculosis Risk**
+(systematic review & meta-analysis).
+
+- **Databases:** PubMed/MEDLINE, Embase, Scopus
+- **Design:** each strategy combines two concept blocks with AND —
+  (1) tuberculosis / MTBC / animal-adapted and zoonotic TB terms and
+  (2) livestock exposure, herd size and density terms —
+  followed by a human-focus limit.
+- Search dates and per-database yields are reported in the review.
+
 ### PubMed/MEDLINE
 
 ```
