@@ -5,10 +5,7 @@ This file contains the full, database-specific search strategies used for the sy
 (systematic review & meta-analysis).
 
 - **Databases:** PubMed/MEDLINE, Embase, Scopus
-- **Design:** each strategy combines two concept blocks with AND —
-  (1) tuberculosis / MTBC / animal-adapted and zoonotic TB terms and
-  (2) livestock exposure, herd size and density terms —
-  followed by a human-focus limit.
+- **Design:** each strategy combines a tuberculosis/MTBC block (including animal-adapted and zoonotic TB terms) with a livestock-exposure block (including herd size and density terms), limited to human studies.
 - Search dates and per-database yields are reported in the review.
 
 ### PubMed/MEDLINE
