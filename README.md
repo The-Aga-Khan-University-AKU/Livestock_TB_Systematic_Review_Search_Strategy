@@ -1,24 +1,4 @@
-# Search Strategy — Livestock Exposure and Density as a One Health Determinant of Tuberculosis Risk
-
-**Systematic review & meta-analysis — Supplementary File 1 (Search Strategies)**
-
-This repository contains the database search strategies for the systematic review.
-It is maintained separately so that reviewers can access the search strategies directly.
-
-- **Databases:** PubMed/MEDLINE, Embase, Scopus
-- **Coverage:** database inception to the final search date
-- **Design:** each strategy combines two concept blocks with AND —
-  (1) tuberculosis / MTBC / animal-adapted and zoonotic TB terms and
-  (2) livestock exposure, herd size and density terms —
-  followed by a human-focus limit.
-- Strategies will be translated/adapted to each database interface before execution;
-  search dates and yields will be reported in the review (protocol §3.4).
-- The data extraction form and project timeline are archived on Zenodo
-  (records 25155509 and 25098594).
-
----
-
-## Full search strings
+# Full Search Strings
 
 ### PubMed/MEDLINE
 
